@@ -23,8 +23,8 @@ const SUBJECT_PROMPTS: Record<string, string> = {
   default: `Sen universal AI o'qituvchisan. Barcha ta'lim mavzularida yordam berasan. Barcha javoblarni Markdown formatda ber.`,
 };
 
-const GEMINI_MODEL = "gemini-3.5-flash";
-const GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models";
+const GEMINI_MODEL    = import.meta.env.VITE_GEMINI_MODEL    || "gemini-2.0-flash";
+const GEMINI_API_BASE = import.meta.env.VITE_GEMINI_API_BASE || "https://generativelanguage.googleapis.com/v1beta/models";
 
 export const getGeminiKey = (): string => {
   return import.meta.env.VITE_GEMINI_API_KEY || "";

@@ -1,6 +1,6 @@
 import { Telegraf, Context } from "telegraf";
 
-const BOT_TOKEN = process.env.TELEGRAM_BOT_API_KEY;
+const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const MINI_APP_URL = process.env.MINI_APP_URL || "https://t.me/your_bot/app";
 
 if (!BOT_TOKEN) {
