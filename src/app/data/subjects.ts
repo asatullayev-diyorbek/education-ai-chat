@@ -1,0 +1,93 @@
+export const subjects = [
+  {
+    id: "mathematics",
+    title: "Matematika",
+    description: "Algebra, geometriya va sonlar dunyosi",
+    icon: "Calculator",
+    color: "from-purple-500 to-pink-500",
+    progress: 65,
+  },
+  {
+    id: "physics",
+    title: "Fizika",
+    description: "Tabiat qonunlari va koinot sirlari",
+    icon: "Atom",
+    color: "from-cyan-500 to-blue-500",
+    progress: 42,
+  },
+  {
+    id: "chemistry",
+    title: "Kimyo",
+    description: "Moddalar va ularning o'zgarishlari",
+    icon: "TestTube",
+    color: "from-green-500 to-emerald-500",
+    progress: 28,
+  },
+  {
+    id: "informatics",
+    title: "Informatika",
+    description: "Dasturlash va raqamli texnologiyalar",
+    icon: "Code",
+    color: "from-orange-500 to-red-500",
+    progress: 78,
+  },
+  {
+    id: "english",
+    title: "Ingliz tili",
+    description: "Xalqaro muloqot tili",
+    icon: "Globe",
+    color: "from-indigo-500 to-purple-500",
+    progress: 55,
+  },
+  {
+    id: "biology",
+    title: "Biologiya",
+    description: "Tirik organizmlar va hayot",
+    icon: "Dna",
+    color: "from-teal-500 to-cyan-500",
+    progress: 38,
+  },
+  {
+    id: "geography",
+    title: "Geografiya",
+    description: "Yer sharining iqlimi va xaritasi",
+    icon: "Map",
+    color: "from-yellow-500 to-orange-500",
+    progress: 50,
+  },
+  {
+    id: "history",
+    title: "Tarix",
+    description: "O'tmish voqealari va sivilizatsiyalar",
+    icon: "Scroll",
+    color: "from-amber-500 to-yellow-500",
+    progress: 33,
+  },
+];
+
+export const features = [
+  {
+    title: "AI Chat",
+    description: "Sun'iy intellekt bilan suhbatlashing",
+    icon: "MessageSquare",
+    color: "from-purple-500 to-pink-500",
+  },
+  {
+    title: "Smart Tushuntirishlar",
+    description: "Oson va tushunarli javoblar",
+    icon: "Lightbulb",
+    color: "from-cyan-500 to-blue-500",
+  },
+  {
+    title: "Quiz Tizimi",
+    description: "Bilimingizni sinab ko'ring",
+    icon: "Trophy",
+    color: "from-green-500 to-emerald-500",
+  },
+  {
+    title: "Progress Tracking",
+    description: "O'sishingizni kuzatib boring",
+    icon: "TrendingUp",
+    color: "from-orange-500 to-red-500",
+  },
+];

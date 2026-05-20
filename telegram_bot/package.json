@@ -1,0 +1,16 @@
+{
+  "name": "eduai-telegram-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=../.env index.js",
+    "dev": "tsx --env-file=../.env index.ts"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "@types/node": "^20.0.0"
+  }
+}
